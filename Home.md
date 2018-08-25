@@ -12,6 +12,8 @@ But at first, I define one more concept, named [class](https://github.com/Giacom
 
 I use this concept to generalize all the other concepts.
 
+Go to the [list](https://github.com/GiacomoZheng/giacomo/wiki/list-(English)) of the all the other definitions.
+
 ## 中文版
 
 为了更准确地描述数学，我创造了一门新的语言，名为`gm`。
@@ -21,3 +23,5 @@ I use this concept to generalize all the other concepts.
 基础的如集合、函数，复杂的如向量空间、同构映射。
 
 但在此之前，我需要再定义一个概念，名为[类](https://github.com/GiacomoZheng/giacomo/wiki/类与实例（中文）)
+
+点击前往所有数学定义的[列表](https://github.com/GiacomoZheng/giacomo/wiki/列表（中文）).
