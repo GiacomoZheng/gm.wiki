@@ -43,7 +43,7 @@ Here is the tutorial to use this language.
 
 0. [two-parts and three-part writing --- 双段论和三段论](0.md)
 
-1. [location and attribution --- 位置和属性](1.md)
+1. [location and attribution --- 位置和属性](1)
 
 2. [constant and temporary --- 常量和临时量](2.md) <!-- 中文名暂定 -->
 3. [class and instance](3.md)
