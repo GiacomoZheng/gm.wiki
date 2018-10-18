@@ -1,27 +1,52 @@
-## English version
+<!-- path: https://github.com/GiacomoZheng/gm/wiki/ -->
+
+<!-- 编辑于18年10月18日 -->
+
+# Introduction 前言
 
 Welcome to my wiki!
 
-`gm` is a language created to rewrite the mathematical expression like a programming language.
+`gm` is a language created for rewriting the mathematical expression like a programming language.
 
 In this repository, I use `gm` to redefine some definitions of mathematics,
 
-from that basis such as set and functon, to the more complex ones like vector space and homomorphism
+Here is the tutorial to use this language.
 
-But at first, I define one more concept, named [class](https://github.com/GiacomoZheng/gm/wiki/list-of-all-the-concepts-(English)).
+---
 
-I use this concept to generalize all the other concepts.
+`gm` 是一门基于我个人的数学书写习惯而完成的语言。
 
-Go to the [list](https://github.com/GiacomoZheng/giacomo/wiki/list-(English)) of the all the other definitions.
+在这份文件中，我用 `gm` 重新书写了一些数学定义，
 
-## 中文版
+这是该语言的教程。
 
-为了更准确地描述数学，我创造了一门新的语言，名为`gm`。
 
-在这份文件中，我用`gm`重新描述了数学中的那些定义，
+# Basic Information 基本信息
 
-基础的如集合、函数，复杂的如向量空间、同构映射。
+* **Everything** is immutable, at least in the standard part.
+* **Everything** is equal (not "="), meaning you can do some basic actions on everything you want to.
+* **Everything** is free, meaning you can overwrite everything you want to rewrite, which won't break the codes you wrote.
 
-但在此之前，我需要再定义一个概念，名为[类](https://github.com/GiacomoZheng/giacomo/wiki/类与实例（中文）)
+* Every **folder**'s name significant and most files should be named as `".gm"`.
 
-点击前往所有数学定义的[列表](https://github.com/GiacomoZheng/giacomo/wiki/所有定义的列表（中文）).
+* 
+
+---
+
+* 一切都是不变的，至少在我使用的标准部分中。
+* 一切都是平等的，表示你可以对任何目标进行基本的操作。
+* 一切都是自由的，你可以重写任何你想要修改的事物，而这不会影响此前的内容。
+
+* 所有文件夹名都是有意义的，而且如果没有特殊情况，文件名应当为 "`.gm`" 。
+
+# Content --- 目录
+
+0. [two-parts and three-part writing --- 双段论和三段论](0.md)
+
+1. [location and attribution --- 位置和属性](1.md)
+
+2. [constant and temporary --- 常量和临时量](2.md) <!-- 中文名暂定 -->
+3. [class and instance](3.md)
+
+注:
+* [basic actions]()
