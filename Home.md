@@ -1,6 +1,6 @@
 <!-- path: https://github.com/GiacomoZheng/gm/wiki/ -->
 
-<!-- 编辑于18年10月18日 -->
+<!-- 编辑于18年10月20日 -->
 
 # Introduction 前言
 
@@ -41,12 +41,17 @@ Here is the tutorial to use this language.
 
 # Content --- 目录
 
-0. [two-parts and three-part writing --- 双段论和三段论](0)
+0. [two-parts and three-part writing --- 双段论和三段论](0)<pre>About definition and statement.
+关于表达</pre>
 
-1. [location and attribution --- 位置和属性](1)
+1. [constant and temporary --- 常量和时量](1) <!-- 中文名暂定 --><pre>The only two type of the ones defined.
+定义的两种结果</pre>
+2. [class and instance](2)
 
-2. [constant and temporary --- 常量和临时量](2) <!-- 中文名暂定 -->
-3. [class and instance](3.md)
+3. [location and attribution --- 位置和属性](3)
+
+4. [symbol, keyword and others --- 符号，关键词和其他](4)
 
 注:
 * [basic actions]()
+* [differnce between class and set]()
