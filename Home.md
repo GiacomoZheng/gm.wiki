@@ -50,6 +50,8 @@ Here is the tutorial to use this language.
 
 4. [symbol, keyword and others --- 符号，关键词和其他](4)
 
+5. [delimiter and separator](5)
+
 注:
 * [basic actions]()
 * [differnce between class and set]()
