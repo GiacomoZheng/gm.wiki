@@ -1,4 +1,6 @@
-<!-- 编辑于18年10月20日 -->
+<!-- path: https://github.com/GiacomoZheng/gm/wiki/ -->
+
+<!-- 编辑于18年10月27日 -->
 
 # Introduction 前言
 
@@ -14,20 +16,19 @@ Here is the tutorial to use this language.
 
 `gm` 是一门基于我个人的数学书写习惯而完成的语言。
 
-在这份文件中，我用 `gm` 重新书写了一些数学定义，
+在这个库中，我用 `gm` 重新书写了一些数学定义，
 
 这是该语言的教程。
 
-
 # Basic Information 基本信息
 
-* **Everything** is immutable<pre>at least the ones in the standard part.</pre>
+* **Everything** is immutable<pre>at least the ones in the my standard part.</pre>
 * **Everything** is equal (not "=")<pre>meaning you can do some basic actions on everything you want to.</pre>
-* **Everything** is free<pre>meaning you can overwrite everything you want to rewrite, which won't break the codes you wrote.</pre>
+* **Everything** is free<pre>meaning you can overwrite everything you want to rewrite, which won't break the codes you wrote before.</pre>
 
-* Every folder's name significant and most files should be named as `".gm"`.
+* Every folder's name significant and except some special case, the files' name should be just`".gm"`.
 
-* 
+* You can see the "class" and "function" here, but they may have sommething difference comparing with the ones in other languages.
 
 ---
 
@@ -37,20 +38,24 @@ Here is the tutorial to use this language.
 
 * 所有文件夹名都是有意义的，而且如果没有特殊情况，文件名应当为 "`.gm`" 。
 
+* 你可以在这里看到“类”以及“函数”，但是它们和其他语言中的有一些区别。
+
 # Content --- 目录
 
-0. [two-parts and three-part writing --- 双段论和三段论](0)<pre>About definition and statement.
+0. [two-parts and three-part form --- 双段论和三段论](0)<pre>About definition and statement.
 关于表达</pre>
 
-1. [constant and temporary --- 常量和时量](1) <!-- 中文名暂定 --><pre>The only two type of the ones defined.
-定义的两种结果</pre>
-2. [class and instance --- 类和例](2)
+1. [class and instance --- 类和例](1)
 
-3. [location and attribution --- 位置和属性](3)
+2. [constant and temporary --- 常量和时量](2)<pre>Abstract instance and Special instance.
+抽象实例和具体实例
+</pre>
 
-4. [symbol, keyword and others --- 符号，关键词和其他](4)
+3. [location and pointer --- 位置和指针](3)
 
-5. [delimiter and separator](5)
+4. [keyword and symbol --- 关键词和符号](4)
+
+5. [delimiter and separator --- 定界符和分隔符](5)
 
 注:
 * [basic actions]()
